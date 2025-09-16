@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodo Sports - Kiwi Baseball</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div id="scoreDisplay">
+                <span>Distance: <span id="distance">0</span>m</span>
+                <span>Best: <span id="bestScore">0</span>m</span>
+            </div>
+            <div id="powerMeter">
+                <div id="powerBar"></div>
+            </div>
+            <button id="startButton">Start Game</button>
+            <button id="restartButton" style="display: none;">New Round</button>
+        </div>
+    </div>
+    <script src="js/game.js"></script>
+    <script src="js/physics.js"></script>
+    <script src="js/dodo.js"></script>
+    <script src="js/kiwi.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
